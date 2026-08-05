@@ -1,4 +1,5 @@
-
-div {
-    font: 100;
+.badge {
+  display: flex;
+  place-items: center;
+  gap: 1em;
 }
