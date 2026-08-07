@@ -1,0 +1,1 @@
+{"mappings":"ACAA","sources":["padel_fixture.bd1bc7a5.css","style.css"],"sourcesContent":[".badge {\n  place-items: center;\n  gap: 1em;\n  display: flex;\n}\n/*# sourceMappingURL=padel_fixture.bd1bc7a5.css.map */\n",".badge {\r\n  display: flex;\r\n  place-items: center;\r\n  gap: 1em;\r\n}\r\n"],"names":[],"version":3,"file":"padel_fixture.bd1bc7a5.css.map"}
